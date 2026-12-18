@@ -129,4 +129,11 @@ minator.bat
 
 ---
 
-Made by **gpsn0w** & **Claude** with dark humor and good intentions (:
+## Credits
+
+- **Author & Creator:** Gabriel Zhechev (**gpsn0w**) — [github.com/gpsn0w](https://github.com/gpsn0w)
+- **Development assistant:** Claude (Anthropic) — helped write and polish the code
+
+Made with dark humor and good intentions (:
+
+© 2026 Gabriel Zhechev. All Rights Reserved.
